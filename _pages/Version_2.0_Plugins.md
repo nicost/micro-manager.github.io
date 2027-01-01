@@ -14,6 +14,8 @@ applications in microscopy:
   - [AssembleData](AssembleData)
   - [AutoLase](AutoLase)
   - [ClearVolume](ClearVolume)
+  - [Deconvolution](Deconvolution) : Richardson-Lucy deconvolution
+    of fluorescence z-stacks, on CPU or GPU.
   - [EMU](EMU)
   - [Flat-Field Correction](Flat-Field_Correction)
   - [FrameProcessor](FrameProcessor) : Perform live frames
